@@ -1,0 +1,160 @@
+<div class="student-dashboard">
+  <!-- Barre de navigation -->
+  <nav class="top-nav">
+    <div class="nav-logo">EduLearn</div>
+    <div class="nav-menu">
+      <a routerLink="/student" routerLinkActive="active">Accueil</a>
+      <a routerLink="/courses" routerLinkActive="active">Cours</a>
+      <a routerLink="/forum" routerLinkActive="active">Forum</a>
+      <a routerLink="/profile" routerLinkActive="active">Profil</a>
+    </div>
+    <div class="nav-actions">
+      <div class="user-avatar">{{ userName.charAt(0).toUpperCase() }}</div>
+      <button class="logout-btn" (click)="logout()">Déconnecter</button>
+    </div>
+  </nav>
+
+  <!-- Bannière d'accueil -->
+  <section class="hero-banner">
+    <div class="hero-content">
+      <h1>Studying Online is now much easier</h1>
+      <p>Knowledge is your first step to freedom.</p>
+      <div class="cta-buttons">
+        <button class="cta-button cta-primary">
+          Join for free
+        </button>
+        <button class="cta-button cta-secondary">
+          Watch how it works
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section "Welcome back" -->
+  <section class="welcome-section">
+    <h2>Welcome back, {{ userName }}! Ready for your next lesson?</h2>
+    <div class="course-slider">
+      <div class="course-card">
+        <img src="assets/img8.jpg" alt="Java Course" class="course-image">
+        <h3 class="course-title">Java course</h3>
+        <div class="course-meta">
+          <span>Lesson 5 of 7</span>
+          <span>⭐ 4.8</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" style="width: 70%;"></div>
+        </div>
+      </div>
+
+      <div class="course-card">
+        <img src="assets/img7.jpg" alt="PHP Course" class="course-image">
+        <h3 class="course-title">Kotlin course</h3>
+        <div class="course-meta">
+          <span>Lesson 3 of 7</span>
+          <span>⭐ 4.6</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" style="width: 40%;"></div>
+        </div>
+      </div>
+
+      <div class="course-card">
+        <img src="assets/img9.jpg" alt="Angular Course" class="course-image">
+        <h3 class="course-title">PHP course</h3>
+        <div class="course-meta">
+          <span>Lesson 6 of 7</span>
+          <span>⭐ 4.9</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" style="width: 85%;"></div>
+        </div>
+      </div>
+
+      <div class="course-card">
+        <img src="assets/img10.jpg" alt="Python Course" class="course-image">
+        <h3 class="course-title">Angular course</h3>
+        <div class="course-meta">
+          <span>Lesson 2 of 7</span>
+          <span>⭐ 4.7</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" style="width: 30%;"></div>
+        </div>
+      </div>
+
+         <div class="course-card">
+        <img src="assets/img11.jpg" alt="Python Course" class="course-image">
+        <h3 class="course-title">Python course</h3>
+        <div class="course-meta">
+          <span>Lesson 2 of 7</span>
+          <span>⭐ 4.7</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" style="width: 30%;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catégories de cours -->
+  <section class="categories-section">
+    <h2>Choice favourite course from top category</h2>
+    <div class="category-grid">
+      <div class="category-card">
+        <div class="category-icon">✏️</div>
+        <h3 class="category-title">Design</h3>
+        <p class="category-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      </div>
+
+      <div class="category-card">
+        <div class="category-icon">💻</div>
+        <h3 class="category-title">Development</h3>
+        <p class="category-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      </div>
+
+      <div class="category-card">
+        <div class="category-icon">📈</div>
+        <h3 class="category-title">Business</h3>
+        <p class="category-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      </div>
+
+      <div class="category-card">
+        <div class="category-icon">📢</div>
+        <h3 class="category-title">Marketing</h3>
+        <p class="category-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      </div>
+
+      <div class="category-card">
+        <div class="category-icon">📷</div>
+        <h3 class="category-title">Photography</h3>
+        <p class="category-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      </div>
+
+      <div class="category-card">
+        <div class="category-icon">🎭</div>
+        <h3 class="category-title">Acting</h3>
+        <p class="category-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-logo">
+      <img src="assets/images/logo-white.png" alt="EduLearn Logo">
+      <span>EduLearn</span>
+    </div>
+    <p class="footer-subtitle">Virtual Class for Zoom</p>
+    <p>Subscribe to get our Newsletter</p>
+    <form class="newsletter-form">
+      <input type="email" placeholder="Your Email" class="newsletter-input">
+      <button type="submit" class="newsletter-btn">Subscribe</button>
+    </form>
+    <div class="footer-links">
+      <a href="#">Careers</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms & Conditions</a>
+    </div>
+    <p class="footer-copyright">© 2025 Class Technologies Inc.</p>
+  </footer>
+</div>
